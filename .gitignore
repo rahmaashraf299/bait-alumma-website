@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-review/
+out/
+test-results/
+playwright-report/
+tests/visual/output/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+!.env.example

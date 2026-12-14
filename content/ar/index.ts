@@ -1,0 +1,7 @@
+export { common } from './common'
+export { home } from './home'
+export { about } from './about'
+export { founder } from './founder'
+export { services, servicesIntro } from './services'
+export { whoWeServe, team, confidentiality } from './pages'
+export { contact, formUi, consultations, privacy, faq, journalUi } from './forms'
